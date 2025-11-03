@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Punctuation Learning – English & Thai</title>
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Kanit&display=swap');
+
+  body {
+    font-family: 'Poppins', 'Kanit', sans-serif;
+    background: linear-gradient(135deg, #dfe9f3 0%, #ffffff 100%);
+    margin: 0;
+    padding: 0;
+    color: #333;
+    overflow-x: hidden;
+  }
+
+  header {
+    text-align: center;
+    padding: 40px 20px 20px;
+    position: relative;
+  }
+
+  header img {
+    width: 90px;
+    animation: float 3s ease-in-out infinite;
+  }
+
+  @keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
+  }
+
+  h1 {
+    font-size: 2rem;
+    color: #3474ff;
+    margin-top: 10px;
+  }
+
+  p.subtitle {
+    font-size: 1.1rem;
+    color: #666;
+  }
+
+  .container {
+    max-width: 900px;
+    margin: 30px auto;
+    background: #fff;
+    border-radius: 15px;
+    padding: 40px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  }
+
+  .example {
+    border-left: 6px solid #79a9ff;
+    margin-bottom: 25px;
+    padding: 20px;
+    border-radius: 12px;
+    background: #f8faff;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .example:hover {
+    transform: scale(1.02);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  }
+
+  .example h3 {
+    color: #3474ff;
+    display: flex;
+    align-items: center;
+  }
+
+  .example h3 img {
+    width: 35px;
+    margin-right: 10px;
+  }
+
+  .highlight {
+    background-color: #d6e4ff;
+    padding: 2px 5px;
+    border-radius: 4px;
+  }
+
+  .th {
+    color: #444;
+    font-size: 0.95rem;
+    background: #eef3ff;
+    border-left: 3px solid #99b3ff;
+    padding: 6px 10px;
+    border-radius: 5px;
+    margin-top: 5px;
+  }
+
+  footer {
+    text-align: center;
+    padding: 25px;
+    color: #555;
+    font-size: 0.9rem;
+    background-color: #f2f6ff;
+  }
+
+  /* Quiz Styles */
+  .quiz {
+    background: #eef3ff;
+    padding: 25px;
+    border-radius: 15px;
+    margin-top: 40px;
+  }
+
+  .quiz h2 {
+    color: #2f5cff;
+    text-align: center;
+  }
+
+  .question {
+    background: #fff;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 15px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+  }
+
+  .qtext {
+    font-weight: 600;
+  }
+
+  .opts {
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .opt {
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 8px 12px;
+    cursor: pointer;
+    font-weight: 600;
+  }
+
+  .opt.correct { background: #e7ffe7; border-color: #16a34a; color: #064e2d; }
+  .opt.wrong { background: #ffe7e7; border-color: #ef4444; color: #7f1d1d; }
+
+  .explain {
+    background: #f5f8ff;
+    border-left: 4px solid #99b3ff;
+    padding: 10px;
+    border-radius: 6px;
+    margin-top: 10px;
+  }
+
+  .scorebar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+  }
+
+  .btn {
+    background: #3474ff;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+  }
+
+  .btn.ghost {
+    background: transparent;
+    color: #3474ff;
+    border: 1px solid #3474ff;
+  }
+
+  .summary {
+    background: #fff;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+    text-align: center;
+  }
+</style>
+</head>
+
+<body>
+  <header>
+    <img src="https://cdn-icons-png.flaticon.com/512/2995/2995433.png" alt="book icon">
+    <h1>Punctuation Practice for N’Gao</h1>
+    <p class="subtitle">Learn punctuation in English & Thai — clear, simple, and fun!</p>
+  </header>
+
+  <div class="container">
+    <!-- LESSON PART -->
+    <div class="example">
+      <h3><img src="https://cdn-icons-png.flaticon.com/512/1048/1048947.png">Full Stop (.)</h3>
+      <p>I wake up early every day. I brush my teeth, take a shower, and get dressed. Then, I eat breakfast with my family before going to school.</p>
+      <p><strong>EN:</strong> A full stop ends a statement and shows a complete idea.</p>
+      <p class="th">จุด (.) ใช้ปิดท้ายประโยคบอกเล่า เพื่อบอกว่าความคิดนี้จบแล้ว</p>
+    </div>
+
+    <div class="example">
+      <h3><img src="https://cdn-icons-png.flaticon.com/512/4144/4144728.png">Comma (,)</h3>
+      <p>My best friends are Anna, Ben, and Lily. We laugh, play games, and sometimes study together after school.</p>
+      <p><strong>EN:</strong> Commas separate items in a list or pause in a sentence.</p>
+      <p class="th">จุลภาค (,) ใช้คั่นคำในรายการหรือช่วงหยุดสั้น ๆ เพื่อให้อ่านลื่นขึ้น</p>
+    </div>
+
+    <div class="example">
+      <h3><img src="https://cdn-icons-png.flaticon.com/512/4144/4144743.png">Apostrophe (’)</h3>
+      <p>It’s a sunny day, and Tom’s bike is shining in the yard.</p>
+      <p><strong>EN:</strong> Apostrophes show ownership or shorten words (it’s = it is).</p>
+      <p class="th">เครื่องหมาย (’) ใช้ย่อคำ เช่น it’s = it is หรือบอกของ เช่น Tom’s bike</p>
+    </div>
+
+    <div class="example">
+      <h3><img src="https://cdn-icons-png.flaticon.com/512/4144/4144788.png">Colon (:) & Semicolon (;)</h3>
+      <p>I need three things: a pencil, a notebook, and an eraser. I read daily; it helps me relax.</p>
+      <p><strong>EN:</strong> A colon introduces a list. A semicolon links two related ideas.</p>
+      <p class="th">โคลอน (:) ใช้นำหน้ารายการ ส่วนเซมิโคลอน (;) ใช้เชื่อมประโยคที่เกี่ยวข้องกัน ใช้เพื่อคั่นประโยคย่อยที่มีความเกี่ยวข้องกัน โดยไม่ต้องใช้คำเชื่อม เช่น and, but เป็นต้น </p>
+    </div>
+
+    <div class="example">
+      <h3><img src="https://cdn-icons-png.flaticon.com/512/4144/4144773.png">Dash (—) & Parentheses ( )</h3>
+      <p>I met my old friend — the one from primary school — at the park (after five years apart).</p>
+      <p><strong>EN:</strong> A dash adds extra info; parentheses add side notes.</p>
+      <p class="th">ขีดกลาง (—) ใช้เน้นคำเสริม ส่วนวงเล็บ ( ) ใช้เพิ่มข้อมูลเสริมเบา ๆ</p>
+    </div>
+
+    <!-- QUIZ -->
+    <div class="quiz">
+      <h2>🎯 20-Question Quiz with Explanations</h2>
+      <div id="quizArea"></div>
+
+      <div class="scorebar">
+        <div id="progressText">Answered 0 / 20 — Score: 0</div>
+        <div>
+          <button class="btn" onclick="restart()">Restart</button>
+          <button class="btn ghost" onclick="scrollToTop()">Back to Top</button>
+        </div>
+      </div>
+
+      <div id="summary" class="summary" style="display:none">
+        <h3 id="finalMsg"></h3>
+        <p id="finalDetail"></p>
+      </div>
+    </div>
+  </div>
+
+  <footer>© 2025 English Studio | Designed for young learners</footer>
+
+<script>
+const quizData = [
+  { q: "Where are you____", correct: "?", explain_en: "It's a question asking for info.", explain_th: "เป็นประโยคคำถามเลยต้องใส่เครื่องหมายคำถาม (?)" },
+  { q: "I like apples____ oranges, and bananas.", correct: ",", explain_en: "Comma separates items in a list.", explain_th: "จุลภาคคั่นรายการ เช่น แอปเปิ้ล, ส้ม, กล้วย" },
+  { q: "Wow____ That was amazing!", correct: "!", explain_en: "Exclamation shows surprise.", explain_th: "แสดงอารมณ์ตกใจ ดีใจ ใช้ (!)" },
+  { q: "He said____ “I’m tired.”", correct: ",", explain_en: "Use comma before quotation.", explain_th: "มี 'He said' ก่อนคำพูดจริง ต้องมีจุลภาคคั่น" },
+  { q: "It____s raining today.", correct: "'", explain_en: "Contraction: it’s = it is.", explain_th: "คำย่อ it’s = it is ใช้เครื่องหมาย (’)" },
+  { q: "I have a pen____ I don’t have paper.", correct: ";", explain_en: "Semicolon joins two close ideas.", explain_th: "เชื่อมประโยคที่ความหมายใกล้กัน ใช้ (;)" },
+  { q: "She finally answered____ after 20 minutes.", correct: "—", explain_en: "Dash adds extra info.", explain_th: "ขีดกลาง (—) ใช้แทรกคำอธิบาย" },
+  { q: "He bought three things____ a book, a pencil, and a bag.", correct: ":", explain_en: "Colon introduces a list.", explain_th: "โคลอน (:) ใช้ก่อนรายการ" },
+  { q: "This is my friend____ Lisa.", correct: ",", explain_en: "Comma before appositive name.", explain_th: "จุลภาคคั่นชื่อที่ขยายคำหน้า" },
+  { q: "Please sit down____ class will start soon.", correct: ",", explain_en: "Comma separates clauses.", explain_th: "คั่นประโยคให้ลื่นขึ้น" },
+  { q: "Mom said____ “Clean your room!”", correct: ",", explain_en: "Comma before direct quote.", explain_th: "มีคำพูดตรง ต้องมีจุลภาคก่อนเปิดคำพูด" },
+  { q: "I have two pets____ a cat and a dog.", correct: ":", explain_en: "Colon introduces explanation.", explain_th: "โคลอนแนะนำรายการที่ตามมา" },
+  { q: "It’s cold outside____ wear your jacket.", correct: ",", explain_en: "Comma shows pause.", explain_th: "เว้นช่วงนิดนึง ใช้จุลภาค" },
+  { q: "He’s my brother____ we play games every weekend.", correct: ",", explain_en: "Comma links two ideas.", explain_th: "ใช้จุลภาคเชื่อมประโยคสองส่วน" },
+  { q: "I was tired____ I went to bed early.", correct: ",", explain_en: "Comma shows cause and effect.", explain_th: "คั่นเหตุและผล ใช้จุลภาค (,)" },
+  { q: "Don’t forget your pen____ you’ll need it.", correct: ",", explain_en: "Comma before result.", explain_th: "คั่นก่อนผลลัพธ์ในประโยค" },
+  { q: "She’s kind____ everyone likes her.", correct: ",", explain_en: "Comma before reason clause.", explain_th: "ใส่เพื่อแยกสาเหตุว่าเพราะใจดี" },
+  { q: "I can’t believe it____ That was awesome!", correct: "!", explain_en: "Strong emotion.", explain_th: "ใช้ (!) แสดงอารมณ์" },
+  { q: "He asked____ “Are you okay?”", correct: ",", explain_en: "Comma before question quote.", explain_th: "ก่อนคำพูดตรงต้องมีจุลภาค" },
+  { q: "Lisa____s book is on the table.", correct: "'", explain_en: "Apostrophe shows ownership.", explain_th: "เครื่องหมาย (’) บอกว่าเป็นของลิซ่า" }
+];
+
+let score = 0;
+let answered = Array(quizData.length).fill(false);
+
+function renderQuiz(){
+  const area=document.getElementById("quizArea");
+  area.innerHTML="";
+  quizData.forEach((item,i)=>{
+    const q=document.createElement("div");
+    q.className="question";
+    q.innerHTML=`<div class="qtext">${i+1}. ${item.q}</div>
+    <div class="opts">${["?",",",".","!",":",";","—","'"].map(o=>`<button class='opt' data-i='${i}' data-v='${o}'>${o}</button>`).join("")}</div>
+    <div class="explain" id="exp${i}" style="display:none;">
+      <strong>EN:</strong> ${item.explain_en}<br>
+      <strong>TH:</strong> ${item.explain_th}
+    </div>`;
+    area.appendChild(q);
+  });
+  document.querySelectorAll(".opt").forEach(btn=>btn.addEventListener("click",()=>check(btn)));
+}
+function check(btn){
+  const i=btn.dataset.i;
+  const val=btn.dataset.v;
+  if(answered[i])return;
+  const item=quizData[i];
+  const exp=document.getElementById("exp"+i);
+  const buttons=btn.parentNode.querySelectorAll(".opt");
+  buttons.forEach(b=>b.disabled=true);
+  if(val===item.correct){
+    btn.classList.add("correct");
+    score++;
+  }else{
+    btn.classList.add("wrong");
+    buttons.forEach(b=>{if(b.textContent===item.correct)b.classList.add("correct")});
+  }
+  exp.style.display="block";
+  answered[i]=true;
+  updateScore();
+}
+function updateScore(){
+  const done=answered.filter(Boolean).length;
+  document.getElementById("progressText").innerText=`Answered ${done} / ${quizData.length} — Score: ${score}`;
+  if(done===quizData.length)showSummary();
+}
+function showSummary(){
+  const sum=document.getElementById("summary");
+  document.getElementById("finalMsg").innerText=`You scored ${score}/${quizData.length}`;
+  document.getElementById("finalDetail").innerText=`คุณตอบถูก ${score} ข้อ จากทั้งหมด ${quizData.length} ข้อ เก่งมากเลย!`;
+  sum.style.display="block";
+  sum.scrollIntoView({behavior:"smooth"});
+}
+function restart(){
+  score=0;
+  answered=Array(quizData.length).fill(false);
+  document.getElementById("summary").style.display="none";
+  renderQuiz();
+  updateScore();
+}
+function scrollToTop(){window.scrollTo({top:0,behavior:"smooth"});}
+renderQuiz();
+updateScore();
+</script>
+</body>
+</html>
